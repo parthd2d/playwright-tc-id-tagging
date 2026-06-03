@@ -1,0 +1,11 @@
+Note: This branch has TC-Tagging for TM => "Playwright TC-Tagging" in TM dashboard
+
+For this branch commands are: 
+
+"sample-test": "npx browserstack-node-sdk playwright test --config=./playwright.config.js",
+"sample-local-test": "npx browserstack-node-sdk playwright test --config=./playwright.local.config.js",
+"postinstall": "npm update browserstack-node-sdk"
+
+Eg:
+
+npm run sample-test

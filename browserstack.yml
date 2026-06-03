@@ -1,0 +1,35 @@
+userName: username
+accessKey: accesskey
+
+projectName: Some New Project # Please update this Project Name
+
+buildName: sdk-int-build 
+
+buildIdentifier: '#${BUILD_NUMBER}' # Supports strings along with either/both ${expression}
+
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: chrome
+    browserVersion: latest
+  - os: OS X
+    osVersion: Ventura
+    browserName: playwright-webkit
+    browserVersion: latest
+  - deviceName: Samsung Galaxy S23 Ultra
+    browserName: chrome
+    osVersion: 13.0
+
+parallelsPerPlatform: 1
+
+browserstackLocal: false # <boolean> (Default false)
+
+framework: playwright
+
+source: node-js-playwright-sample-sdk:v1
+
+debug: true # <boolean> # Set to true if you need screenshots for every selenium command ran
+networkLogs: true # <boolean> Set to true to enable HAR logs capturing
+consoleLogs: errors # <string> Remote browser's console debug levels to be printed (Default: errors)
+
+testObservability: true
